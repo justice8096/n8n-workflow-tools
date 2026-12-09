@@ -1,0 +1,13 @@
+{
+  "name": "n8n-workflow-tools",
+  "version": "0.1.0",
+  "description": "Makes n8n workflows portable: replaces hardcoded absolute file paths with named placeholders and a config file, after showing you the plan.",
+  "author": {
+    "name": "Justice E. Chase",
+    "url": "https://github.com/justice8096"
+  },
+  "license": "CC0-1.0",
+  "homepage": "https://github.com/justice8096/n8n-workflow-tools",
+  "repository": "https://github.com/justice8096/n8n-workflow-tools",
+  "keywords": ["n8n", "workflows", "portability", "paths", "automation"]
+}

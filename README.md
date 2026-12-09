@@ -221,4 +221,4 @@ Issues and pull requests are welcome. Please include test cases for new features
 
 ## License
 
-MIT License — see LICENSE file for details.
+CC0-1.0. See `LICENSE`.
