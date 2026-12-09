@@ -1,6 +1,6 @@
 ---
 name: n8n-workflow-tools
-description: Migrate hardcoded paths in n8n workflows to config-driven portable format
+description: "Migrate hardcoded paths in n8n workflows to config-driven portable format"
 version: 0.1.0
 ---
 
